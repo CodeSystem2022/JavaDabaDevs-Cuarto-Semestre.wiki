@@ -1,13 +1,11 @@
-Welcome to the JavaDabaDevs-Cuarto-Semestre wiki!
-
-# Bienvenido a la Wiki de JavaDabaDevs!
+# Bienvenido a la Wiki de JavaDabaDev's!
 ![](https://i.ibb.co/sKtD6Jw/crop-jdevs.png)
 
 
 
 # Página Principal
 
-¡Bienvenidos a nuestra Wiki! Aquí encontrarás documentación sobre diferentes áreas de nuestro proyecto.
+¡Bienvenidos a nuestra Wiki! Aquí encontrarás documentación sobre diferentes áreas de nuestros proyectos.
 
 - [JavaScript](JavaScript/README.md)
 - [Java](Java/README.md)
