@@ -2,7 +2,7 @@ Welcome to the JavaDabaDevs-Cuarto-Semestre wiki!
 
 # Bienvenido a la Wiki de JavaDabaDevs!
 ![](https://i.ibb.co/sKtD6Jw/crop-jdevs.png)
-Este es un ejemplo de una página de Wiki en Markdown.
+
 
 ## Sección 1
 
