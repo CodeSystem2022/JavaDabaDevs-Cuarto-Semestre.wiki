@@ -32,8 +32,7 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   </a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="
-![image](https://github.com/CodeSystem2022/JavaDabaDevs-Cuarto-Semestre/assets/77926233/91321d87-535b-4b77-a94d-70070b6d6091)
+    <img src="https://github.com/CodeSystem2022/JavaDabaDevs-Cuarto-Semestre/assets/77926233/91321d87-535b-4b77-a94d-70070b6d6091)
 " alt="nodejs" width="40" height="40"/>
   </a>
   <a href="https://www.mysql.com" target="_blank" rel="noreferrer">
