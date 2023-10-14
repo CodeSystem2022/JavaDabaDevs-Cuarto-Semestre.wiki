@@ -32,10 +32,12 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   </a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://nodejs.org/docs/v0.10.2/logos/" alt="nodejs" width="40" height="40"/>
+    <img src="
+![image](https://github.com/CodeSystem2022/JavaDabaDevs-Cuarto-Semestre/assets/77926233/91321d87-535b-4b77-a94d-70070b6d6091)
+" alt="nodejs" width="40" height="40"/>
   </a>
   <a href="https://www.mysql.com" target="_blank" rel="noreferrer">
-    <img src="[URL_DE_LA_IMAGEN_DE_MYSQL](https://www.mysql.com/about/legal/logos.html)" alt="mysql" width="40" height="40"/>
+    <img src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" alt="mysql" width="40" height="40"/>
   </a>
 </p>
 
