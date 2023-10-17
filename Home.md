@@ -22,7 +22,7 @@ Para crear una wiki en GitHub, simplemente debes ir al repositorio correspondien
 # Cuarto Semestre-Tecnicatura en Programación-UTN FRSR
 
 ¡Bienvenidos a nuestra Wiki! Aquí encontrarás documentación sobre diferentes áreas de nuestros proyectos.
-
+- [Scrum](Scrum/README.md)
 - [JavaScript](JavaScript/README.md)
 - [Java](Java/README.md)
 - [Python](Python/README.md)
