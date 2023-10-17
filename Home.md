@@ -1,6 +1,8 @@
 # Bienvenido a la Wiki de JavaDabaDev's!
 ![](https://i.ibb.co/sKtD6Jw/crop-jdevs.png)
 
+Profesor   `Ariel Betancud`         https://github.com/ArielBetancud22 <br>
+
 # ¿Qué es una Wiki?
 
 Una "wiki" en GitHub se refiere a una sección colaborativa dentro de un repositorio de GitHub donde los usuarios pueden crear y editar páginas de documentación, tutoriales, guías y otro contenido relacionado con el proyecto. GitHub es una plataforma de desarrollo de software que permite a los equipos colaborar en proyectos utilizando el sistema de control de versiones Git.
