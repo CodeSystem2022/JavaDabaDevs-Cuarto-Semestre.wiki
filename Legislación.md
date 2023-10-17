@@ -1,3 +1,23 @@
+# Legislación y Reglamentación en TICs:
+
+Argentina también cuenta con leyes y reglamentaciones específicas relacionadas con las TICs. Algunos aspectos relevantes incluyen:
+
+* Ley de Servicios de Comunicación Audiovisual (Ley Nº 26.522):
+
+Esta ley regula los servicios de comunicación audiovisual, incluyendo la radiodifusión y la televisión por cable, y busca promover la diversidad de voces en los medios de comunicación.
+Establece límites a la concentración de medios para evitar el monopolio de la información.
+Promueve la producción y distribución de contenidos audiovisuales independientes y regionales.
+
+* Ley de Protección de Datos Personales en Medios Electrónicos (Ley Nº 26.388):
+
+Esta ley complementa la Ley de Habeas Data y se enfoca en la protección de datos personales en medios electrónicos, como internet y bases de datos digitales.
+Regula el tratamiento de datos personales en línea y establece principios de seguridad y privacidad para la información digital.
+
+* Ley de Firma Electrónica (Ley Nº 25.506):
+
+Esta ley establece el marco legal para el uso de firmas electrónicas y documentos electrónicos en transacciones comerciales y legales.
+Reconoce la validez legal de las firmas electrónicas y fomenta su uso en procesos digitales.
+
 # Ley de Hábeas Data:
 
 La Ley de Habeas Data en Argentina es la Ley Nº 25.326, y se trata de una normativa que regula la protección de datos personales. Esta ley establece los derechos de las personas sobre la información que se guarda sobre ellas en bases de datos públicas o privadas. Algunos puntos clave incluyen:
@@ -26,25 +46,7 @@ La Ley de Habeas Data en Argentina es la Ley Nº 25.326, y se trata de una norma
 La Ley de Habeas Data en Argentina es fundamental para proteger la privacidad y los derechos de los individuos en un mundo cada vez más digitalizado. Asegura que las organizaciones respeten los principios de transparencia, consentimiento y confidencialidad al tratar datos personales.
 
 
-# Legislación y Reglamentación en TICs:
 
-Argentina también cuenta con leyes y reglamentaciones específicas relacionadas con las TICs. Algunos aspectos relevantes incluyen:
-
-* Ley de Servicios de Comunicación Audiovisual (Ley Nº 26.522):
-
-Esta ley regula los servicios de comunicación audiovisual, incluyendo la radiodifusión y la televisión por cable, y busca promover la diversidad de voces en los medios de comunicación.
-Establece límites a la concentración de medios para evitar el monopolio de la información.
-Promueve la producción y distribución de contenidos audiovisuales independientes y regionales.
-
-* Ley de Protección de Datos Personales en Medios Electrónicos (Ley Nº 26.388):
-
-Esta ley complementa la Ley de Habeas Data y se enfoca en la protección de datos personales en medios electrónicos, como internet y bases de datos digitales.
-Regula el tratamiento de datos personales en línea y establece principios de seguridad y privacidad para la información digital.
-
-* Ley de Firma Electrónica (Ley Nº 25.506):
-
-Esta ley establece el marco legal para el uso de firmas electrónicas y documentos electrónicos en transacciones comerciales y legales.
-Reconoce la validez legal de las firmas electrónicas y fomenta su uso en procesos digitales.
 
 * Ley de Delitos Informáticos (Ley Nº 26.388):
 
