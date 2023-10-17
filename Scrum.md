@@ -1,4 +1,4 @@
-Utilizamos al metodología de trabajo **Scrum**, tenemos todas las tareas que el equipo va a realizar el en Backlog
+Utilizamos la metodología de trabajo **Scrum**, tenemos todas las tareas que el equipo va a realizar en el Backlog
 
 En dicho dashboard tenemos los estados: 
 
@@ -27,3 +27,5 @@ En dicho dashboard tenemos los estados:
 |Semana 10|David Esteche|
 |Semana 11|Margarita Campos|
 
+# Video dónde, el Scrum Master de la semana, indica cómo realizar los Backlog
+https://www.youtube.com/watch?v=LAzk7fvoJ_E&t=488s
