@@ -19,6 +19,8 @@ Recursos adicionales: Puedes agregar enlaces a recursos externos, artículos, vi
 
 Para crear una wiki en GitHub, simplemente debes ir al repositorio correspondiente, hacer clic en la pestaña "Wiki" y comenzar a crear y editar páginas utilizando el lenguaje de marcado compatible (como Markdown). Cada página puede contener texto, imágenes y enlaces, lo que te permite estructurar y presentar tu contenido de manera efectiva.
 
+https://docs.github.com/es/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+
 # Cuarto Semestre-Tecnicatura en Programación-UTN FRSR
 
 ¡Bienvenidos a nuestra Wiki! Aquí encontrarás documentación sobre diferentes áreas de nuestros proyectos.
