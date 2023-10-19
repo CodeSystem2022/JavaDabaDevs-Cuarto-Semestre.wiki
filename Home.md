@@ -44,8 +44,8 @@ https://docs.github.com/es/communities/documenting-your-project-with-wikis/addin
     <img src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" alt="mysql" width="40" height="40"/>
   </a>
 </p>
-### `Somos The JavaDabaDev's:`
-Integrantes Cuarto Semestre : 
+### Somos The JavaDabaDev's: 
+
 - :heavy_check_mark: Ciro Valentin Martinez Gonzalez [[https://github.com/pilochincho]]
 - :heavy_check_mark: David Esteche [[https://github.com/Davo-e]]
 - :heavy_check_mark: Johana Martínez [[https://github.com/JohanaMM]]
