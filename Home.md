@@ -24,14 +24,50 @@ Profesor   `Ariel Betancud`         https://github.com/ArielBetancud22 <br>
   </a>
 </p>
 
-- [JavaScript](JavaScript/README.md)
-- [Java](Java/README.md)
-# Python
-## **PYTHON**
+## **JAVA SCRIPT**
+### [Clase 1]()
+### [Clase 2]()
+### [Clase 3]()
+### [Clase 4]()
+### [Clase 5]()
+### [Clase 6]()
+### [Clase 7]()
+### [Clase 8]()
+### [Clase 9]()
 
-### 1. [Clase 1]()
-- [Node](Node/README.md)
-- [Ecommerce](Ecommerce/README.md)
+## **JAVA**
+### [Clase 1]()
+### [Clase 2]()
+### [Clase 3]()
+### [Clase 4]()
+### [Clase 5]()
+### [Clase 6]()
+### [Clase 7]()
+### [Clase 8]()
+### [Clase 9]()
+
+## **PYTHON**
+### [Clase 1](https://github.com/CodeSystem2022/JavaDabaDevs-Cuarto-Semestre/wiki/PY%E2%80%90Clase-1)
+### [Clase 2]()
+### [Clase 3]()
+### [Clase 4]()
+### [Clase 5]()
+### [Clase 6]()
+### [Clase 7]()
+### [Clase 8]()
+### [Clase 9]()
+
+## **NODE**
+### [Clase 1]()
+### [Clase 2]()
+### [Clase 3]()
+### [Clase 4]()
+### [Clase 5]()
+### [Clase 6]()
+### [Clase 7]()
+### [Clase 8]()
+### [Clase 9]()
+
 - [Base de Datos](Base%20de%20Datos/README.md)
 - [Legislación](Legislación/README.md)
 
