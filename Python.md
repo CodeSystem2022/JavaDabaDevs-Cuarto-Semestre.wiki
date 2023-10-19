@@ -91,6 +91,7 @@ Proporciona un menú interactivo para operaciones CRUD en usuarios. Las opciones
 - `eliminar(usuario)`: Elimina un usuario.
 
 
+
 #CLASE 2
 Trabajando con Tipos de Datos y Sistemas de Numeración
 
