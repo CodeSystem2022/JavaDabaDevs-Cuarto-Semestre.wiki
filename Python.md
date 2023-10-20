@@ -144,3 +144,54 @@ Ejemplos:
 - Sistema binario: `a = 0b1010` (el prefijo `0b` indica que el número está en binario)
 
 La función `int()` en Python es extremadamente versátil y permite la conversión entre diferentes sistemas numéricos, como se demostró en los ejemplos anteriores de conversión entre bases numéricas.
+
+
+### Clase 01 Laboratorio con Python - 14 de Agosto de 2023.
+
+1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML<br>
+1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql<br>
+1.3 Vamos a avanzar con la clase entidad Usuario<br>
+1.4 Comenzamos con la Clase de UsuarioDAO<br>
+1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario<br>
+1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario<br>
+1.7 Prueba final<br>
+
+  #### 1.0 Dato importante sobre Visual Studio Code por Tamara Piccini
+  [Video Visual Studio Code ](https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94092/mod_lesson/intro/VSC%20Extensions%20Server%20%20Share.mp4)
+  
+  #### 1.1 Comenzamos con el laboratorio de usuario: como tarea se debe crear el UML
+  
+  [video 1 ](https://drive.google.com/file/d/1-cVysuksfoL50bc_rqZxGYbhTg0ea0vJ/view?usp=drive_link)
+  
+  #### 1.2 Comenzamos a cargar la base de datos -> continuamos con postgresql
+   
+  [video 2](https://drive.google.com/file/d/1-E9DQ7xrN1vjk4PlCE6_YYuNQlWcVK0L/view?usp=drive_link)
+  
+  #### 1.3 Vamos a avanzar con la clase entidad Usuario
+  [video 3](https://drive.google.com/file/d/1BD1PqDA0TV0H9D13KRwcCVOpClE9prji/view?usp=drive_link)
+  
+  #### 1.4 Comenzamos con la Clase de UsuarioDAO
+  [video 4](https://drive.google.com/file/d/1lDv_tW3s2UPzhT6w99E20d15BYgDXo7N/view?usp=drive_link)
+  
+  [video 5](https://drive.google.com/file/d/1RcfOxogqHQdTfqiu8qSemXMulyQdiBc2/view?usp=drive_link)
+  
+  #### 1.5 Comenzamos las pruebas de la Clase UsuarioDAO y menu_app_usuario
+  [video 6](https://drive.google.com/file/d/1b2VmnrjeSsIRzWQQkOczITjJYSKFqZD0/view?usp=drive_link)
+  
+  #### 1.6 Comenzamos a generar las diferentes opciones en menu_app_usuario
+  [video 7](https://drive.google.com/file/d/1fo83Tq3IVaJ_c_-pQGHgPKQMNflSd3y-/view?usp=drive_link)
+  
+  [video 8](https://drive.google.com/file/d/1EN0ilUDkICjTquF8ABXTZX8by8jdUnPT/view?usp=drive_link)
+  
+  [video 9](https://drive.google.com/file/d/1ceL-VGphZGZ0SaFbpXmUgnn3MHBKy5Eh/view?usp=drive_link)
+  
+  [video 10](https://drive.google.com/file/d/1YEa_p0aop3PCSNkBuiQ0YU4mCbDrdIkv/view?usp=drive_link)
+  
+  #### 1.7 Prueba final
+  Para todos los que no quieren parar de crecer, les comparto cursos dictados desde la escuela de EDteam, todos son gratuitos, aquí esta el enlace:
+  
+  [Curso EDTeam](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado? 
+  utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email)
+
+
+
