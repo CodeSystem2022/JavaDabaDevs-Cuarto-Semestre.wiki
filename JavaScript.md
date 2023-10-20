@@ -2,7 +2,7 @@
 
 # Javascript
 
-# Clase 1
+# Clase 1 (Abrió: lunes, 14 de agosto de 2023, 18:00)
 ### Clase 01 E-commerce Básico Parte 01
 
 ## 1.1 Comenzamos con el proyecto
@@ -17,7 +17,7 @@ https://drive.google.com/file/d/15tKd8lsVtems-omxHe8vwrXQYV6F62Fc/view?usp=drive
 ## 1.4 Mostrando detalles finales
 https://drive.google.com/file/d/1O1g110kBpUXDXRQmuJJzYCImU3q1Kj5P/view?usp=drive_link
 
-# Clase 2
+# Clase 2 Abrió: (lunes, 28 de agosto de 2023, 18:00)
 ### Clase 02 E-commerce Básico Parte 02
 ## 2.1 Código de botón de compra
 https://drive.google.com/file/d/1XeMo8D93ink34UTWmLRI2NzN3c0JjIYE/view?usp=drive_link
@@ -29,7 +29,7 @@ https://drive.google.com/file/d/1pzD00qCXd_7nNPmi_hhzjduQMkvv2b-O/view?usp=drive
 https://drive.google.com/file/d/17dC5N6sBQ8uOgzXx97hEL2NJu7Ay8Jv2/view?usp=drive_link
 https://drive.google.com/file/d/1s2Q1D1RPNFOEakzOd3lazHRf1tRn0s66/view?usp=drive_link
 
-# Clase 3
+# Clase 3 (Abrió: lunes, 14 de agosto de 2023, 18:00)
 ### Clase 03 E-commerce Básico Parte 03
 ## 3.1 Avanzamos en el Body
 https://drive.google.com/file/d/1GJ6w7nMIczUQVZT5gaxzK3CP63XMl4Q2/view?usp=drive_link
@@ -50,7 +50,7 @@ https://drive.google.com/file/d/188hpNJIi5I_Id42QTTDEEY-4AeVJntf2/view?usp=drive
 https://drive.google.com/file/d/1BbajxakUS6VEpZ5RgQmwxVKVQu80G_nD/view?usp=drive_link
 https://drive.google.com/file/d/1f3P-FD8oIFt1dYTFrvpwYqtboUf-uQe-/view?usp=drive_link
 
-# Clase 4
+# Clase 4 (Abrió: lunes, 11 de septiembre de 2023, 18:00)
 ## Clase 04 E-commerce Básico Parte 04
 https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94227/mod_lesson/intro/ecommerce-tendencias.jpg
 ## 4.1 Contador de productos en el botón del carrito
@@ -82,7 +82,7 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94227/mod_lesson/intro/ecom
 
 [video 10](https://drive.google.com/file/d/10idTrkvfVcgjcM2zyubDBNY3n4KfdLI9/view?usp=drive_link)
 
-# Clase 5
+# Clase 5 (Abrió: lunes, 14 de agosto de 2023, 18:00)
 ## Clase 05 Proyecto con stack pern por Daniel Guerrero -> Parte 1
 https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/database-performance-issues-1024x410.jpeg
 
@@ -121,7 +121,7 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 
 [video 12](https://drive.google.com/file/d/1xGPnN86mgs-EEVEGmdjDwOZkXRiAd3TZ/view?usp=drive_link)
 
-# Clase 6
+# Clase 6 (Abrió: lunes, 14 de agosto de 2023, 18:00)
 ## Clase 06 Proyecto con stack pern por Daniel Guerrero -> Parte 2
 ### Continuamos con lo que ya comenzamos en el proyecto con el Stack PERN, agradecemos a Daniel Guerrero por su aporte a la tecnicatura -> se recomienda que hagan este excelente trabajo para crecer en los conocimientos de diferentes tecnologías...
 
@@ -152,7 +152,7 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 ### 6.6 Método actualizarTarea
 [video 9](https://drive.google.com/file/d/1Zg7hxW4RTtyjd3YaDUvqulVN8_t0CApW/view?usp=drive_link)
 
-# Clase 7
+# Clase 7 (Abrió: lunes, 14 de agosto de 2023, 18:00)
 ## Clase 07 Proyecto con stack pern por Daniel Guerrero -> Parte 3
 ### 7.1 Registro -> Archivo auth.routes.js => signup Parte 1 -> Configurando signup
 [video 1](https://drive.google.com/file/d/14QeSMgKaJ-VzEeg_B8j6N7CmkeJ_A_TQ/view?usp=drive_link)
@@ -189,3 +189,10 @@ https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94228/mod_lesson/intro/Capt
 
 Hay que animarse a hacer este proyecto, vale la pena!!!
 Profesor Ariel Betancud
+
+# Clase 8 (Abrió: lunes, 9 de octubre de 2023, 18:00)
+## Clase 08 Proyecto con stack pern por Daniel Guerrero -> Parte 4
+
+
+
+
