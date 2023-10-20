@@ -193,5 +193,193 @@ La función `int()` en Python es extremadamente versátil y permite la conversi�
   [Curso EDTeam](https://ed.team/blog/que-puedes-estudiar-completamente-gratis-en-edteam-incluye-certificado? 
   utm_source=brevo&utm_campaign=%20Newsletter%20104%20%20cursos%20gratis%20en%20EDteam%20%20no%20premium&utm_medium=email)
 
+# Clase 2
+### Clase 02 Profundizando en Python con Sistemas Numéricos -> Parte 1 - 28 de Agosto de 2023.
+
+2.1 Comenzamos con -> Decimal, Binario, Octal y Hexadecimal<br>
+2.2 Seguimos con -> Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)<br>
+2.3 Tipo float como constructor y comienzo de exponencial<br>
+2.4 Exponencial negativo y positivo. <br>
+2.5 Valor Infinito Positivo y negativo. <br>
+
+
+## 2.1 Comenzamos con -> Decimal, Binario, Octal y Hexadecimal
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/Sis%20num.png
+
+[video 1](https://drive.google.com/file/d/1HyXjH03rdgSrerxmeqWlkm1HjtlUNC1M/view?usp=drive_link)
+
+## 2.2 Seguimos con -> Decimal, Binario, Octal y Hexadecimal Ahora con int('valor', base)
+
+[video 2](https://drive.google.com/file/d/1Vzw_q7x2qDp7Nf2yfDnyhK-1TM8cs2a0/view?usp=drive_link)
+
+[video 3](https://drive.google.com/file/d/1VHgE5f2ecPhfFufbI1JeMG7upqKOSEHn/view?usp=drive_link)
+
+## 2.3 Tipo float como constructor y comienzo de exponencial
+
+[video 4](https://drive.google.com/file/d/1rCS8uqI5c4Vza5YGnKoRTQRBNU30-wGF/view?usp=drive_link)
+
+## 2.4 Exponencial negativo y positivo
+
+[video 5](https://drive.google.com/file/d/1z9q5uL7L3MelHxh9CNaIqO9uZJEj3Xiu/view?usp=drive_link)
+
+## 2.5 Valor Infinito Positivo y negativo
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94209/mod_lesson/intro/descarga.png?time=1693246099874
+
+[video 6](https://drive.google.com/file/d/1zpei-fuIV3KnCrxVPMPZXuoSs4mdu_wX/view?usp=drive_link)
+
+[video 7](https://drive.google.com/file/d/1n8sqfuOiayjw4Yz3V_YNmRJCV32LOC8q/view?usp=drive_link)
+
+# Clase 3
+## Clase 03 Profundizando en Python con Sistemas Numéricos y String -> Parte 2 - 04 de Septiembre de 2023. 
+
+1.1 Tipo NaN (Not a Number)<br>
+1.2 Tipo Bool: Partes 1, 2, 3, 4 y 5<br>
+1.3 Concatenación de String<br>
+1.4 Clase help(): Partes 1 y 2<br>
+
+
+### 1.1 Tipo NaN (Not a Number)
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/0_xUe5HglgQntK4aVJ.jpg
+
+[video 1](https://drive.google.com/file/d/1Awh9Yc1bYX5GEo7J2DSCh967P62Z0qk9/view?usp=drive_link)
+
+## 1.2 Tipo Bool 
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/featured.jpg
+
+## Parte 1 -> Trabajamos con el constructor bool()
+
+[video 2](https://drive.google.com/file/d/1HSeTaSIkmwNjstjIQ6VF9ptrMENwiCxm/view?usp=drive_link)
+
+## Parte 2 -> Utilizamos el tipo str (String)
+
+[video 3](https://drive.google.com/file/d/17HV0ka_Jd-rmsiWxCyXP_UgUN-94A2zx/view?usp=drive_link)
+
+## Parte 3 -> Trabajamos con las Colecciones
+
+[video 4](https://drive.google.com/file/d/13G2ASu6iL9knm8y6nD6MS2CjKoDxSEdw/view?usp=drive_link)
+
+## Parte 4 -> Sentencia de control if else
+
+[video 5](https://drive.google.com/file/d/10pyOmUfyIYRexIfMbMiiV3U3H0Vb5zV-/view?usp=drive_link)
+
+## Parte 5 -> Terminamos con ciclos
+
+[Vídeo 6](https://drive.google.com/file/d/15VG7iMD57PHhcoZFY7yMDEOqQcKjyEzz/view?usp=drive_link)
+
+## 1.3 Concatenación de String
+
+[video 7](https://drive.google.com/file/d/1EWgBJt3mK4hXD6WgM3QhOnPgr8u6Hz-K/view?usp=drive_link)
+
+## 1.4 Clase help()
+
+## Parte 1 -> Consulta con la clase str (String)
+
+[video 8](https://drive.google.com/file/d/1tLwEZzOVZ3vr9gsRi7ZFqJGAJ8aD02qD/view?usp=drive_link)
+
+## Parte 2 -> Consulta con el módulo math
+
+[video 9](https://drive.google.com/file/d/1DvDpA1bDfh_vtLEJUPZOZh0msPppLJTP/view?usp=drive_link)
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94210/mod_lesson/intro/image.jpeg
+
+# Clase 4
+## Clase 04 Hoy hay CUESTIONARIO
+
+https://youtube.com/live/Z0uC_QwAGdM?feature=share
+
+### 4.1 Hoy solo tendremos el cuestionario de Diseño para programadores -> deben tomar el cuestionario donde tendrán múltiples opciones, una de ellas es la correcta, 19 preguntas que deberán aprobar con 9, un resultado menor a este, hará que deban tomar nuevamente el cuestionario, la duración es de media hora, si en las dos oportunidades no has logrado el porcentaje deseado, deberás tomar nota, y enviarme en formato PDF las respuestas que creas correctas, siendo esta la última oportunidad, el propósito de esta metodología es que se aprendan bien los conceptos para una buena calidad de servicio en programación.
+
+# Clase 5
+## Clase 05 Profundizando en String
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94212/mod_lesson/intro/1637739067090.gif
+
+### 5.1 Documentación -> doc string
+
+[video 1](https://drive.google.com/file/d/133XGTqDjReGgqoEAcYS0J5idwHV9Jhgc/view?usp=drive_link)
+
+### 5.2 Dunder doc (__doc__) -> parte 1 y 2
+
+[video 2](https://drive.google.com/file/d/1nmUCf5qZvgZiU6DvtDWZWI5N2d7vkBlX/view?usp=drive_link)
+
+[video 3](https://drive.google.com/file/d/1WHK_3KdO25BcxHmsbXi9luFfVjP5rcaN/view?usp=drive_link)
+
+### 5.3 String inmutables
+
+[VIDEO 4](https://drive.google.com/file/d/1_SJ1t8MH2oNe30CrkGtrf_iPdAKvkkQu/view?usp=drive_link)
+
+### 5.4 Método join para colecciones a cadenas -> Parte 1 y 2
+
+[video 5](https://drive.google.com/file/d/1FRr5UhVgKHeXIjY9y315mA4JUrgdQO5V/view?usp=drive_link)
+
+[Vídeo 6](https://drive.google.com/file/d/1HDaUtasqLcvPPtDad3gcZigdta1kFdBJ/view?usp=drive_link)
+
+### 5.5 Método split cadena a lista -> Parte 1 y 2
+
+[video 7](https://drive.google.com/file/d/1d2h9boGRWjW00q2PbUbD7QRDOyhxL1CC/view?usp=drive_link)
+
+[video 8](https://drive.google.com/file/d/1YrV6UClh7jUM7_uTsEMp7Vaob8qs7GBp/view?usp=drive_link)
+
+# Clase 6
+## Clase 06 Profundizando en String -> Parte 2
+
+### 6.1 Parámetro posicional de tipo String
+
+[video 1](https://drive.google.com/file/d/1MfBO33S5X1uQRWSLAm_zW479prM8U_36/view?usp=drive_link)
+
+### 6.2 Avanzamos desde una tupla
+
+[video 2](https://drive.google.com/file/d/1qweGtrubrzBJKtTRlpEzWDHy3ZG4DIIG/view?usp=drive_link)
+
+### 6.3 Uso del método format() -> utilizamos place holder Parte -> 1
+
+[video 3](https://drive.google.com/file/d/1gqYTMrQ6SGoPhxD8jFsEkh03dW2m_01C/view?usp=drive_link)
+
+### Parte -> 2
+
+[VIDEO 4](https://drive.google.com/file/d/1tMVLx6OCkwaF_YQjh-8Z3O8LWxPSQ49w/view?usp=drive_link)
+
+### Parte -> 3
+
+[video 5](https://drive.google.com/file/d/1kM2V-7iLSpwY6umKKs4tl-joz_OEMt78/view?usp=drive_link)
+
+### 6.4 Uso del template literal
+
+[Vídeo 6](https://drive.google.com/file/d/1US46aIp9RtW-T8TkeZe3Hz3sy3gLvkBi/view?usp=drive_link)
+
+### 6.5 Uso del método print() para dar formato en la salida
+
+[video 7](https://drive.google.com/file/d/1QfgewOZvg_EeGz2GvKhs7rAFiolbRM5H/view?usp=drive_link)
+
+### 6.6 Máquinas Virtuales -> Aporte de Francisco Rodeles
+
+https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/94213/mod_lesson/intro/Virtualizar-Windows-en-Mac-con-una-maquina-virtual-VirtualBox.jpg
+
+[video 8](https://drive.google.com/file/d/16XQ23ODcUWMoSurIxTDKUXNH_JYowPTf/view?usp=drive_link)
+
+
+# Clase 7
+## Clase 07 Proyecto en Python -> será para analizar el código
+
+### 7.1 Proyecto en Python by Virginia Castellano -> Presentación
+
+[video 1](https://drive.google.com/file/d/18v_nFIWM4q8ImQKWvquUsrLxpM8pvAM9/view?usp=drive_link)
+
+### 7.2 Abriendo un poco el código y explicando lo que sucede
+
+[video 2](https://drive.google.com/file/d/1iT-MjxoyVC6gOk7eRG39NfPnLtifH9Vo/view?usp=drive_link)
+
+### Al ver este repositorio a través del enlace que ahora les dejo, analicen profundamente todo lo que se logró y al nivel que se logró, tengan en cuenta cada librería, cada herramienta, cada tecnología, de este proyecto algo útil podemos obtener ante alguna demanda laboral.
+
+Gracias a la compañera por el video: [Virginia Castellano](https://github.com/virginiacastellano)
+
+[acceso al repositorio](https://github.com/virginiacastellano/Ecommerce)
+
+
+# Clase 8
 
 
