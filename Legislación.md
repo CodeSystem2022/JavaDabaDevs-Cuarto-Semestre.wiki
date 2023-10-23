@@ -29,14 +29,21 @@ La Ley de Habeas Data en Argentina es la Ley Nº 25.326, y se trata de una norma
 * Derechos de los Individuos:
 
 * Derecho de Acceso: Las personas tienen el derecho de acceder a la información almacenada sobre ellas en las bases de datos. Esto les permite conocer qué información se ha recopilado y con qué propósito.
+
 * Derecho de Rectificación: Si los datos son inexactos, desactualizados o incorrectos, los individuos tienen el derecho de corregirlos.
+
 * Derecho de Eliminación (Derecho al Olvido): Las personas pueden solicitar la eliminación de sus datos personales de una base de datos cuando ya no son necesarios para el propósito para el cual fueron recopilados.
+
 * Consentimiento Informado: Las organizaciones deben obtener el consentimiento informado de las personas antes de recopilar y utilizar sus datos personales. El consentimiento debe ser libre, específico e inequívoco.
+
 * Derecho a la Confidencialidad: Se garantiza la confidencialidad de la información personal, y su divulgación está sujeta a restricciones legales.
+
 * Prohibiciones y Sanciones:
 
 * La ley prohíbe la transferencia de datos personales a terceros sin el consentimiento del titular.
+
 * Las organizaciones que no cumplan con esta ley pueden enfrentar sanciones que incluyen multas económicas y la inhabilitación para el tratamiento de datos personales.
+
 * Registro de Bases de Datos: Las organizaciones que mantienen bases de datos con información personal deben registrarlas en un registro público, lo que brinda transparencia y control sobre la existencia de estas bases.
 
 * Autoridad de Control: La Agencia de Acceso a la Información Pública (AAIP) en Argentina es la entidad encargada de supervisar y hacer cumplir esta ley.
@@ -44,9 +51,6 @@ La Ley de Habeas Data en Argentina es la Ley Nº 25.326, y se trata de una norma
 * Protección en el Ámbito Internacional: La Ley de Habeas Data también establece que los datos personales transferidos a otros países deben recibir un nivel adecuado de protección en línea con los estándares de privacidad argentinos.
 
 La Ley de Habeas Data en Argentina es fundamental para proteger la privacidad y los derechos de los individuos en un mundo cada vez más digitalizado. Asegura que las organizaciones respeten los principios de transparencia, consentimiento y confidencialidad al tratar datos personales.
-
-
-
 
 * Ley de Delitos Informáticos (Ley Nº 26.388):
 
@@ -57,4 +61,7 @@ Protege la integridad y la seguridad de la información en línea.
 
 Argentina tiene regulaciones específicas para el comercio electrónico, incluyendo la obligación de proporcionar información clara sobre productos y servicios en línea, la protección del consumidor en transacciones digitales y la regulación de contratos electrónicos.
 
-* Derechos de Autor en el Ámbito Digital:
+* Derechos de Autor en el Ámbito Digital
+
+* Ley 9070
+[Ley 9070 - Acceso a la Información Pública](https://campus.frsr.utn.edu.ar/moodle/pluginfile.php/95866/mod_resource/content/1/LEY%209070%20-%20ACCESO%20A%20LA%20INFORMACION.pdf)
