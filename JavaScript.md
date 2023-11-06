@@ -230,7 +230,7 @@ Parte -> 2
 
 
 Culminación de un camino largo de codear y testear, vamos que falta lo último para completar el proyecto.
-Profesor Ariel Betancud
+Profesor Ariel Betancud...
 
 
 
