@@ -382,5 +382,231 @@ Gracias a la compañera por el video: [Virginia Castellano](https://github.com/v
 
 
 # Clase 8
+Clase 08 Python en Entorno Profesional -> Parte 1
+Requisitos de finalización
+Abrió: lunes, 9 de octubre de 2023, 18:00
+Cierra: sábado, 7 de diciembre de 2030, 08:50
 
+
+
+
+Aquí esta el video en vivo desde el canal de YouTube:
+
+Clase en Vivo
+
+8.1 Vamos a entrar en los diferentes enlaces -> leer la información e installar
+
+Teclear aquí para VER el video 1
+
+Se debe instalar la terminal de Linux en Windows
+
+Activar linux en window 10
+
+Aquí está la guía de instalación en windows desde Microsoft
+
+Microsoft
+
+Introducción a WSL -> lectura y guía de instalación subsistema windows
+
+WSL
+
+Lista de reproducción desde YouTube de como seguir los pasos de instalación:
+
+
+
+Otro video desde YouTube por si quedan dudas, errores -> aunque trata de la instalación de Docker tiene una buena guía de la instalación de wsl 2
+
+
+Reproducir Vídeo
+Aquí aunque muestra instalaciones sobre Docker, también es útil para instalar wsl
+
+El objetivo es que les quede funcionando la terminal de wls, Linux en windows, estas son las instalaciones requeridas para todos los que tienen windows 10, no otro. También encontrarán guía para macOS y los que tienen Linux, son los que mejor están ante esta situación, están listos para empezar.
+
+Clase 09 Python en Entorno Profesional -> Parte 2
+Requisitos de finalización
+Abrió: lunes, 23 de octubre de 2023, 18:00
+Cierra: miércoles, 7 de agosto de 2030, 08:50
+
+
+
+
+Aquí esta el video en vivo desde el canal de YouTube:
+
+Clase en Vivo
+
+9.1 Terminal Linux -> Comandos para iniciar Python Profesional
+
+Les sugiero: La carpeta a crear deben ponerle el nombre de -> py-project
+
+                       El archivo dentro de esta carpeta debe llamarse -> hello.py
+
+Teclear aquí para VER el video 1
+
+9.2 Comandos para utilizar e instalar dependencias
+
+Teclear aquí para VER el video 2
+
+9.3 Más instalaciones por hacer y extensiones para VSC
+
+Teclear aquí para VER el video 3
+
+9.4 Configuraciones, instalaciones para solucionar posibles errores
+
+Teclear aquí para VER el video 4
+
+9.5 Como se ejecutan desde la terminal los archivos.py
+
+Teclear aquí para VER el video 5
+
+9.6 Creamos el repositorio en GitHub desde la terminal
+
+Recuerden que para crear el repositorio deben utilizar el comando -> git init
+
+Yo no lo utilizo porque ya lo había hecho y no lo grabe
+
+Teclear aquí para VER el video 6
+
+9.7 Solucionamos fallas en GitHub -> Guía y enlace desde YouTube
+
+Teclear aquí para VER el video 7
+
+
+
+
+Reproducir Vídeo
+En el enlace da los pasos para lograr la conexión sin problemas
+
+comandos a agregar en la terminal mostrados en el video de YouTube:
+
+Paso 1 -> ls -al ~/.ssh
+
+Paso 2 -> ssh-keygen -t ed25519 -C "tu_correo@mail.com"
+
+Paso 3 -> Enter file in which to save the key (/root/.ssh/id_ed25519):NO COLOCAR NADA SOLO ENTER
+
+Paso 4 -> Enter passphrase (empty for no passphrase): password
+
+Paso 5 -> Enter same passphrase again: password   => ingresamos de nuevo la contraseña
+
+Paso 6 -> The key fingerprint is: nos genera un código personal con nuestro correo
+
+Paso 7 -> eval `ssh-agent -s`  ingresamos este comando press enter
+
+Paso 8 -> ssh-add ~/.ssh/id_ed25519  ingresamos este comando press enter
+
+Paso 9 -> nos pide el password de nuevo => debemos ingresarlo luego enter
+
+Paso 10 -> cat ~/.ssh/id_ed25519.pub   ingresar ahora este comando press enter
+
+Paso 11 -> copy and paste en github.perfil Settings => SSH and GPG Keys 
+
+Paso 12 -> New SSH key
+
+Paso 13 -> Colocar un título
+
+Paso 14 -> Pegar el código que obtuvimos desde la terminal en ubuntu => create
+
+Paso 15 -> ahora hacemos un git push origin master o main => elegir una de las dos
+
+Si elegiste master y era main va a crear la rama master o viceversa.
+
+
+
+
+---SOLUCIONADO---
+
+Repasar
+
+Clase 10 Python en Entorno Profesional -> Parte 3
+Requisitos de finalización
+Abrió: lunes, 30 de octubre de 2023, 18:00
+Cierra: sábado, 7 de diciembre de 2030, 08:50
+
+
+
+
+Aquí esta el video en vivo desde el canal de YouTube:
+
+
+Reproducir Vídeo
+10.1 Configuramos el gitignore y el README.md
+
+Teclear aquí para VER el video 1
+
+10.2 Creamos la carpeta game con el archivo main.py
+
+El código está en el siguiente ->  enlace a GitHub
+
+Teclear aquí para VER el video 2
+
+Copy & Paste y luego jugamos
+
+10.3 ¿Qué es pip? -> el gestor de paquetes de python
+
+Teclear aquí para VER el video 3
+
+10.4 Instalación global de matplotlib
+
+Teclear aquí para VER el video 4
+
+10.5 Instalación del entorno virtual con los paquetes necesarios
+
+Teclear aquí para VER el video 5
+
+Aquí están los comandos para eliminar errores:
+
+# Crear entorno virtual con el nombre venv
+
+python3 -m venv venv
+
+# Activar entorno virtual
+
+source venv/bin/activate
+
+# pip freeze para verificar que no ha nada instalado aún
+
+pip3 freeze
+
+# Instalar 
+
+Antes de instalar Pillow(se instala con matplotlib), 
+
+asegúrate de haber instalado las dependencias:
+
+$ sudo apt-get install python-dev python-setuptools
+
+$ sudo apt-get install libtiff5-dev libjpeg8-dev zlib1g-dev libfreetype6-dev liblcms2-dev libwebp-dev tcl8.6-dev tk8.6-dev python-tk
+
+# pip freeze para verificar lo instalado solo en el entorno virtual
+
+pip3 freeze
+
+desde aquí vamos a instalar un paquete:
+
+
+pip3 install matplotlib + enter
+
+
+
+10.6 Creamos los archivos de main.py y charts.py
+
+Teclear aquí para VER el video 6
+
+10.7 Configuramos el main.py y ejecutamos
+
+Teclear aquí para VER el video 7
+
+ 
+
+10.8 Ahora vamos a ver algo de Docker by Francisco Rodeles
+
+
+
+
+
+Teclear aquí para VER el video 8
+
+Tenemos la oportunidad de hacer preguntas, hoy está Francisco desde Zoom para ayudar en Docker
+
+Repasar
 
