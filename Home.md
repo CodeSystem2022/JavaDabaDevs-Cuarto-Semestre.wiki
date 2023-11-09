@@ -44,13 +44,13 @@ https://docs.github.com/es/communities/documenting-your-project-with-wikis/addin
     <img src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" alt="mysql" width="40" height="40"/>
   </a>
 </p>
-### Somos The JavaDabaDev's: 
+## Somos The JavaDabaDev's: 
 
-- :heavy_check_mark: Ciro Valentin Martinez Gonzalez [[https://github.com/pilochincho]]
-- :heavy_check_mark: David Esteche [[https://github.com/Davo-e]]
-- :heavy_check_mark: Johana Martínez [[https://github.com/JohanaMM]]
-- :heavy_check_mark: Araceli Pintos [[https://github.com/AraceliPintos]]
-- :heavy_check_mark: Augusto Casado [[https://github.com/Augustonc]]
-- :heavy_check_mark: Gilda Carolina Mamani Condori [[https://github.com/CMCNY]]
-- :heavy_check_mark: Margarita Luisa Campos [[https://github.com/vrunito2021]]
-- :heavy_check_mark: Marcelo Alejandro Boujón [[https://github.com/boujonmarcelo]]
+   - :heavy_check_mark: [Ciro Valentin Martinez Gonzalez](https://github.com/CiroValentinMartinezG)
+   - :heavy_check_mark: [David Esteche](https://github.com/David-Esteche)
+   - :heavy_check_mark: [Johana Martínez](https://github.com/JohanaMM)
+   - :heavy_check_mark: [Araceli Pintos](https://github.com/AraceliPintos)
+   - :heavy_check_mark: [Augusto Casado](https://github.com/Augustonc)
+   - :heavy_check_mark: [Gilda Carolina Mamani Condori](https://github.com/CarolinaMamani)
+   - :heavy_check_mark: [Margarita Luisa Campos](https://github.com/MARITACAMPOS)
+   - :heavy_check_mark: [Marcelo Alejandro Boujón](https://github.com/boujonmarcelo)
