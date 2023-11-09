@@ -1,1 +1,0 @@
-![Ejemplo de imagen en GitHub](https://i.imgur.com/qaPOw7t.png)
